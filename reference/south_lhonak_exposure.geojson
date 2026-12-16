@@ -1,0 +1,572 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3029,
+          27.8781
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B1",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3762,
+          27.8807
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B2",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5293,
+          27.7612
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B3",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5386,
+          27.7567
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B4",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5544,
+          27.732
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B5",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.559,
+          27.7246
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B6",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5969,
+          27.6664
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B7",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.604,
+          27.6591
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B8",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6038,
+          27.6563
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B9",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6092,
+          27.6422
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B10",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6192,
+          27.6267
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B11",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6224,
+          27.6181
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B12",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6289,
+          27.6137
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B13",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6465,
+          27.6017
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B14",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6566,
+          27.591
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B15",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6542,
+          27.5662
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B16",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6448,
+          27.5501
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B17",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6436,
+          27.5498
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B18",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5809,
+          27.5286
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B19",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5418,
+          27.5276
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B20",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5265,
+          27.5092
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B21",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5239,
+          27.4788
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B22",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5156,
+          27.4116
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B23",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5157,
+          27.411
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B24",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4802,
+          27.3724
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B25",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4585,
+          27.2496
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B26",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4767,
+          27.2421
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B27",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4914,
+          27.2314
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B28",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4853,
+          27.2045
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B29",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4973,
+          27.1855
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B30",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.5017,
+          27.1316
+        ]
+      },
+      "properties": {
+        "kind": "observed_bridge_damage",
+        "name": "Bridge B31",
+        "lake_id": "south-lhonak",
+        "impact": "Observed damage",
+        "source": "https://doi.org/10.1126/science.ads2659",
+        "source_table": "S6"
+      }
+    }
+  ],
+  "summary": {
+    "classification": "Observed downstream impacts from the October 2023 South Lhonak GLOF",
+    "lake_id": "south-lhonak",
+    "source": "https://doi.org/10.1126/science.ads2659",
+    "supplement": "https://eprints.whiterose.ac.uk/224098/",
+    "source_table": "S6",
+    "observed_major_bridges": 31,
+    "synthetic": false
+  }
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>South Lhonak Lake Outburst | Satellite Image Case Study</title>
+  <meta name="description" content="Compare Sentinel-2 imagery before and after the October 2023 South Lhonak Lake outburst in Sikkim, India.">
+  {% if study is defined %}
+  <style>{{ stylesheet|safe }}</style>
+  {% else %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+  <script src="{{ url_for('static', filename='dashboard.js') }}" defer></script>
+  {% endif %}
+</head>
+<body>
+<main>
+  <header><h1>South Lhonak Lake Outburst</h1><p>Satellite image case study · Sikkim, India · October 2023</p></header>
+  {% if comparison %}
+  <section class="panel comparison" aria-labelledby="comparison-title">
+    <h2 id="comparison-title">The lake before and after the outburst</h2>
+    <p>Both methods detected less water in the area that was clear on both dates.</p>
+    {% if comparison_src %}
+    <img class="satellite-comparison" src="{{ comparison_src }}" alt="Sentinel-2 false-color images of South Lhonak Lake before and after the 2023 outburst. Teal marks water detected by NDWI and amber marks the pre-event lake area excluded by the October quality mask.">
+    {% endif %}
+    <div class="table-scroll">
+      <table>
+        <caption>Water detected within the area clear on both dates</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">26 Sep 2023</th><th scope="col">9 Oct 2023</th><th scope="col">Water loss detected</th></tr></thead>
+        <tbody>
+        {% for name, row in comparison.methods.items() %}
+        <tr><th scope="row">{{ name }}</th>{% for day in comparison.observations %}<td>{{ '%.2f'|format(row.shared_clear_detected_water_ha[day]) }} ha</td>{% endfor %}<td>{{ '%.2f'|format(row.shared_clear_change_ha|abs) }} ha</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">The October quality filter excluded about half of the September lake outline. These results measure the shared clear area. They cannot establish the whole-lake loss.</p>
+    <p class="muted">Contains modified Copernicus Sentinel data (2023), accessed through <a href="https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a">Element 84 Earth Search</a>.</p>
+  </section>
+  {% endif %}
+  <p role="status" id="status"></p>
+  <div class="layout">
+    <section class="panel">
+      <div class="section-head"><h2>{% if comparison %}Published radar observations{% else %}Lake observations{% endif %}</h2><label>Lake <select id="lake"></select></label></div>
+      <canvas id="map" role="img" aria-label="Coordinate map of the selected lake and available downstream layers"></canvas>
+      <p class="muted" id="geometry-note"></p>
+      <div class="section-head"><h3>Area by observation</h3><strong id="change"></strong></div>
+      <div id="series"></div>
+      <p class="muted" id="review"></p>
+    </section>
+    <aside>
+      <section class="panel"><h2>Susceptibility screening</h2><div id="screening"></div></section>
+      <section class="panel"><h2>Downstream exposure</h2><p id="exposure"></p><p id="exposure-source"></p></section>
+      <section class="panel"><h2>Segmentation baseline</h2><p id="model"></p><details id="model-details" hidden><summary>View held-out examples</summary><p class="muted">Image, reference mask, prediction. Source <a href="https://www.kaggle.com/datasets/aatishshresthaa/glacial-lake-dataset">Aatish Shrestha’s Glacial Lake Dataset on Kaggle</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><img{% if preview_src is undefined or preview_src %} src="{{ preview_src|default('/model-preview.png') }}"{% endif %} alt="Six satellite images alongside reference and predicted glacial lake masks" loading="lazy"></details></section>
+    </aside>
+  </div>
+</main>
+{% if study is defined %}
+<script id="study-data" type="application/json">{{ study|tojson }}</script>
+<script>{{ script|safe }}</script>
+{% endif %}
+</body>
+</html>

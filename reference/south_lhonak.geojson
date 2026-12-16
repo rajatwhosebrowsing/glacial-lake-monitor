@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [88.1835861, 27.9144306]},
+      "properties": {
+        "lake_id": "south-lhonak",
+        "name": "South Lhonak Lake",
+        "observation_date": "2023-09-28",
+        "area_ha": 167.4,
+        "method": "Published estimate · Sentinel-1A",
+        "source": "https://ndem.nrsc.gov.in/documents/Disaster_Document/2023/SK/skflood50dsc04102023/skflood50dsc04102023_vap3.pdf",
+        "pre_event_context": "Sikkim’s post-disaster assessment reports that the lake grew from 42 ha in 1990 to 135 ha in 2019.",
+        "context_source": "https://ssdma.nic.in/Uploads/PdfFiles/SIKKIM%20PDNA.pdf#page=192"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [88.1835861, 27.9144306]},
+      "properties": {
+        "lake_id": "south-lhonak",
+        "name": "South Lhonak Lake",
+        "observation_date": "2023-10-04",
+        "area_ha": 60.3,
+        "method": "Published estimate · RISAT-1A",
+        "source": "https://ndem.nrsc.gov.in/documents/Disaster_Document/2023/SK/skflood50dsc04102023/skflood50dsc04102023_vap3.pdf"
+      }
+    }
+  ]
+}
