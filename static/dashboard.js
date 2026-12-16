@@ -117,6 +117,10 @@ function display(data) {
   }
   const selector = find('lake');
   for (const [id, name] of lakes) selector.add(new Option(name, id));
+  find('lake-picker').hidden = lakes.size < 2;
+  const lakeName = find('lake-name');
+  lakeName.hidden = lakes.size !== 1;
+  if (lakes.size === 1) lakeName.textContent = lakes.values().next().value;
   const exposure = data.exposure.features || [];
   const referenceExposure = data.reference_exposure?.features || [];
   const test = data.model;
@@ -138,7 +142,7 @@ function display(data) {
     const connected = observed.length || reference.length;
     drawMap(history.slice(-1), connected ? features : []);
     renderSeries(history);
-    find('status').textContent = data.provenance?.label || 'Historical research case study';
+    find('status').textContent = data.provenance?.label || '';
     find('geometry-note').textContent = observed.length
       ? 'Latest available lake geometry. Amber marks downstream layers when available.'
       : 'Approximate lake location. The areas below were published by NRSC/ISRO.';
