@@ -42,7 +42,7 @@ td { white-space: nowrap; }
 </head>
 <body>
 <main>
-  <header><h1>South Lhonak Lake Outburst</h1><p>Satellite image case study · Sikkim, India · October 2023</p></header>
+  <header><h1>South Lhonak Lake Outburst</h1><p>Historical case study · Sikkim, India · October 2023</p></header>
   <section class="panel comparison" aria-labelledby="comparison-title">
     <h2 id="comparison-title">The lake before and after the outburst</h2>
     <p>Both methods detected less water in the area that was clear on both dates.</p>
@@ -63,7 +63,11 @@ td { white-space: nowrap; }
   <p role="status" id="status"></p>
   <div class="layout">
     <section class="panel">
-      <div class="section-head"><h2>Published radar observations</h2><label>Lake <select id="lake"></select></label></div>
+      <div class="section-head">
+        <h2>Published radar observations</h2>
+        <span class="muted" id="lake-name" hidden></span>
+        <label id="lake-picker" hidden>Lake <select id="lake"></select></label>
+      </div>
       <canvas id="map" role="img" aria-label="Coordinate map of the selected lake and available downstream layers"></canvas>
       <p class="muted" id="geometry-note"></p>
       <div class="section-head"><h3>Area by observation</h3><strong id="change"></strong></div>
@@ -197,6 +201,10 @@ function display(data) {
   }
   const selector = find('lake');
   for (const [id, name] of lakes) selector.add(new Option(name, id));
+  find('lake-picker').hidden = lakes.size < 2;
+  const lakeName = find('lake-name');
+  lakeName.hidden = lakes.size !== 1;
+  if (lakes.size === 1) lakeName.textContent = lakes.values().next().value;
   const exposure = data.exposure.features || [];
   const referenceExposure = data.reference_exposure?.features || [];
   const test = data.model;
@@ -218,7 +226,7 @@ function display(data) {
     const connected = observed.length || reference.length;
     drawMap(history.slice(-1), connected ? features : []);
     renderSeries(history);
-    find('status').textContent = data.provenance?.label || 'Historical research case study';
+    find('status').textContent = data.provenance?.label || '';
     find('geometry-note').textContent = observed.length
       ? 'Latest available lake geometry. Amber marks downstream layers when available.'
       : 'Approximate lake location. The areas below were published by NRSC/ISRO.';
